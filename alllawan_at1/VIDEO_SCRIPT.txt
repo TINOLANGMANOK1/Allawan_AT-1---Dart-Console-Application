@@ -1,0 +1,74 @@
+DART CONSOLE APP VIDEO SCRIPT
+
+Total video length: about 2 to 3 minutes
+
+----------------------------------------
+SCENE 1 - INTRODUCTION
+Time: 00:00 - 00:20
+Action:
+- Show the project folder or terminal opening.
+- Show the app name on screen: "Number Guessing Game".
+- Start with a clean, friendly camera/recording angle.
+
+What to say:
+"Hello everyone. Today I am showing my Dart console application, which is a simple number guessing game. The player enters a number between 1 and 100, and the app tells them if the guess is too high, too low, or correct. This project is easy to understand and it shows the use of Dart, Riverpod, models, and services."
+
+Pause: 2 seconds before next scene.
+
+----------------------------------------
+SCENE 2 - APP DEMONSTRATION
+Time: 00:20 - 01:15
+Action:
+- Open terminal.
+- Run the app with: dart run bin/guessing_game.dart
+- Show the welcome message.
+- Type a guess such as 50.
+- Show the app response: "Too low" or "Too high".
+- Type another guess.
+- Show final correct guess message.
+
+What to say:
+"Now I will run the app. The game starts by telling the user to guess a number between 1 and 100. I enter my first number, and the app responds by telling me if it is too low or too high. This keeps going until the user gets the right answer. The app is simple, but it shows how a console program can interact with the user through text input and output."
+
+Pause: 2 seconds.
+
+----------------------------------------
+SCENE 3 - USER INPUT EXPLANATION
+Time: 01:15 - 01:45
+Action:
+- Highlight the input line in the terminal.
+- Point to the code or explain the flow verbally.
+- Show the program waiting for input.
+
+What to say:
+"The user input is handled using Dart's stdin.readLineSync method. The app reads the number typed by the user, checks if it is valid, and then sends it to the game logic for processing. If the number is not between 1 and 100, the app shows an error message and asks again. This makes the program interactive and easy to use."
+
+Pause: 2 seconds.
+
+----------------------------------------
+SCENE 4 - EXPLAINING RIVERPOD
+Time: 01:45 - 02:25
+Action:
+- Show the provider file or the relevant code.
+- Point to the provider and service classes.
+- Keep it simple and clear.
+
+What to say:
+"This project uses Riverpod for dependency injection. I created a service class that holds the game logic, like generating the secret number and checking each guess. Then I created a provider that gives this service to the rest of the app. In other words, the app does not create the service manually in every place. Instead, Riverpod provides it when it is needed. This makes the code cleaner, easier to manage, and better for future changes."
+
+Pause: 2 seconds.
+
+----------------------------------------
+SCENE 5 - FINAL CLOSING
+Time: 02:25 - 02:45
+Action:
+- Show a short final screen or simply end on the terminal output.
+
+What to say:
+"In summary, this project is a simple console game, but it also demonstrates important software ideas. We used a model to store the game state, a service to handle the business logic, and Riverpod to inject the service into the app. Thank you for watching."
+
+Pause: 2 seconds.
+
+----------------------------------------
+Optional spoken note during the final screen:
+"This project is easy to run and easy to explain, and it clearly shows how Dart console applications can use Riverpod in a real project."
